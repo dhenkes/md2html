@@ -1,0 +1,26 @@
+# Haskell / Stack
+.stack-work/
+dist-newstyle/
+*.hi
+*.o
+*.dyn_hi
+*.dyn_o
+*.chi
+*.chs.h
+.cabal-sandbox/
+cabal.sandbox.config
+cabal.project.local
+.HTF/
+.ghc.environment.*
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+.Spotlight-V100
+.Trashes
+
+# Test output
+test-content/
+test-output*/
